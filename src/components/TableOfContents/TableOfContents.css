@@ -12,3 +12,32 @@
   font-size: 1.1em;
   line-height: 1.5em;
 }
+
+.TableOfContents .MuiStepButton-root {
+  padding-bottom: 4em;
+}
+
+@media (max-width: 700px) {
+  .TableOfContents .MuiStepper-root {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .TableOfContents .MuiStep-root {
+    padding: 0;
+  }
+
+  .TableOfContents .MuiStepConnector-root {
+    display: none;
+  }
+
+  .TableOfContents .MuiStepButton-root {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 1em 0;
+  }
+
+  .TableOfContents .step-section-title {
+    overflow-wrap: anywhere;
+  }
+}
