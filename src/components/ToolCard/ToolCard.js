@@ -19,8 +19,6 @@ import Zoom from '@material-ui/core/Zoom';
 // we're using <Icon /> anyway. 
 import Icon from '@material-ui/core/Icon';
 
-import IconButton from '@material-ui/core/IconButton';
-
 class ToolCard extends Component {
   constructor(props) {
     super(props);
@@ -70,11 +68,12 @@ class ToolCard extends Component {
           </CardContent>
           <Divider/>
           {this.props.badges && this.props.badges.length > 0 && (
-            <CardActions disableSpacing>
+            <CardActions className="tool-badges" disableSpacing>
               {this.props.badges.map((badge, i) => {
                 return(
                   <Tooltip arrow 
-                          interactive 
+                          interactive
+                          disableTouchListener
                           key={i}
                           title={
                               <div className="tooltip-text">
@@ -83,11 +82,14 @@ class ToolCard extends Component {
                             } 
                           TransitionComponent={Zoom}
                   >
-                    <IconButton style={{
-                      color: this.props.highlighted_badges.indexOf(badge.icon) === -1 ? 'grey' : '#F4B701'
-                    }}>
-                      <Icon>{badge.icon}</Icon>
-                    </IconButton>
+                    <span className="tool-badge">
+                      <Icon aria-hidden="true" style={{
+                        color: this.props.highlighted_badges.indexOf(badge.icon) === -1 ? 'grey' : '#F4B701'
+                      }}>
+                        {badge.icon}
+                      </Icon>
+                      <span className="tool-badge-label">{badge.text}</span>
+                    </span>
                   </Tooltip>
                 );
               })}
