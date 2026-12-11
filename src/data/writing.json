@@ -301,6 +301,34 @@
         ]
       },
       {
+        "title": "novelWriter",
+        "subtitle": "Plain-text editor for novel writing",
+        "homepage_url": "https://novelwriter.io/",
+        "description": "Write a manuscript in separate documents and organize chapters, notes, and characters in a single project. Project documents are stored as plain-text files.",
+        "badges": [
+          {
+            "icon": "money_off",
+            "text": "Free software"
+          },
+          {
+            "icon": "desktop_windows",
+            "text": "Available on Windows"
+          },
+          {
+            "icon": "desktop_mac",
+            "text": "Available on Mac"
+          },
+          {
+            "icon": "desktop_windows",
+            "text": "Available on Linux"
+          },
+          {
+            "icon": "groups",
+            "text": "Open-source software"
+          }
+        ]
+      },
+      {
         "title": "LivingWriter",
         "subtitle": "Word processor",
         "homepage_url": "https://livingwriter.com/",
