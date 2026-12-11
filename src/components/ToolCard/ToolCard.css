@@ -15,3 +15,41 @@
   height: 0;
   padding-top: 50%;
 }
+
+.ToolCard .tool-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px;
+}
+
+.ToolCard .tool-badge-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 700px), (hover: none) {
+  .ToolCard .tool-badges {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .ToolCard .tool-badge {
+    gap: 8px;
+    padding: 4px 12px;
+    min-width: 0;
+    box-sizing: border-box;
+    max-width: 100%;
+  }
+
+  .ToolCard .tool-badge-label {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+    overflow-wrap: anywhere;
+  }
+}
