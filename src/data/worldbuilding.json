@@ -358,6 +358,23 @@
     "section": "World bibles",
     "tools": [
       {
+        "title": "Serial fiction continuity worksheet",
+        "subtitle": "Track continuity across chapters",
+        "homepage_url": "https://guide.castlori.com/continuity-worksheet/#blank-record",
+        "square_logo_url": "/logos/castlori.webp",
+        "description": "Track what happened, what each character knows, and what the reader has been told. Includes a worked example, a blank worksheet, and Markdown export. Free to use without an account.",
+        "badges": [
+          {
+            "icon": "money_off",
+            "text": "Free to use"
+          },
+          {
+            "icon": "cloud",
+            "text": "Web-based product"
+          }
+        ]
+      },
+      {
         "title": "Notebook.ai",
         "subtitle": "The smart worldbuilding notebook",
         "homepage_url": "https://www.notebook.ai",
