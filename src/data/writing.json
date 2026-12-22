@@ -301,6 +301,28 @@
         ]
       },
       {
+        "title": "Wordhoard",
+        "subtitle": "Journal and novel editor",
+        "homepage_url": "https://wordhoard.simonilincev.com",
+        "square_logo_url": "/logos/wordhoard.png",
+        "screenshot_url": "/screenshots/wordhoard.jpg",
+        "description": "New words in your novel and your journal count toward the same daily goal. A book is one long page with an outline and version history.",
+        "badges": [
+          {
+            "icon": "money_off",
+            "text": "Free software"
+          },
+          {
+            "icon": "desktop_mac",
+            "text": "Available on Mac"
+          },
+          {
+            "icon": "groups",
+            "text": "Open-source software"
+          }
+        ]
+      },
+      {
         "title": "LivingWriter",
         "subtitle": "Word processor",
         "homepage_url": "https://livingwriter.com/",
